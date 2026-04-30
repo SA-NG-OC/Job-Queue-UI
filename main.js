@@ -1,7 +1,7 @@
 /* ============================
    CONFIG & STATE
 ============================ */
-const API_BASE = window.location.origin;
+const API_BASE = 'https://job-queue-3id7.onrender.com/';
 
 const state = {
     token: localStorage.getItem('access_token') || null,
